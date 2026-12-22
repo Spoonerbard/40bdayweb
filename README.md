@@ -4,15 +4,15 @@ A mobile-first, static guest-information site for a Taskmaster-themed 40th birth
 
 ## Personalise the briefing
 
-Edit `index.html` and replace its remaining bracketed values before sharing the site. The event date and calendar time are set to 20 March 2027, 2:00–10:00 pm GMT; the countdown targets the 2:00 pm start. The calendar links use Board and Bean Chesterfield as the event location.
+Edit `index.html` and replace its remaining bracketed values before sharing the site. The event date and calendar time are set to 20 March 2027, 2:00–10:00 pm GMT; the countdown targets the 2:00 pm start. The calendar links use Board & Bean, 21 South Street, Chesterfield, S40 1QX as the event location.
 
 ### Information still needed
 
 - [ ] **The Logistics (`index.html`):** Confirm the arrival window and curfew.
-- [ ] **The venue (`index.html`):** Add the full street address, transport/parking advice, and replace the map link's `VENUE+ADDRESS`.
-- [ ] **Food and drink (`index.html`):** Add food details, serving time, dietary options, and bar/payment details.
-- [ ] **Dietary requirements (`index.html`):** Add the contact name, working email address, and notification deadline.
-- [ ] **The Final Judgement (`index.html`):** Set the RSVP deadline and replace the example form URL with the real RSVP destination.
+- [ ] **The venue (`index.html`):** Add transport/parking advice and confirm the map pin for Board & Bean, 21 South Street, Chesterfield, S40 1QX.
+- [ ] **Food and drink (`index.html`):** Review the linked [Board & Bean menu](https://boardandbean.co.uk/menu) and confirm serving time, dietary options, and bar/payment details.
+- [ ] **Dietary requirements (`index.html`):** Confirm whether a dietary contact name, working email address, and notification deadline are needed.
+- [ ] **The Final Judgement (`index.html`):** Set the RSVP deadline and provide separate RSVP instructions or a response method; downloading the calendar invitation does not submit an RSVP.
 - [ ] **Organiser contact (`index.html`):** Add the organiser's name and contact details.
 - [ ] **Task deadlines (`rules.html`, `tasks/index.html`, `tasks/suggest-a-new-task.html`, and `tasks/list_tasks.md`):** Confirm the final task-submission cutoff and keep all copies consistent.
 
