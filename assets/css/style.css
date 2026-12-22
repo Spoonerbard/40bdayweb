@@ -204,6 +204,12 @@ h1 {
   font-size: 1.05rem;
 }
 
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
 .button {
   display: inline-flex;
   align-items: center;
@@ -228,6 +234,17 @@ h1 {
 }
 
 .button--red:hover {
+  background: var(--red-dark);
+}
+
+.button--outline {
+  border-color: var(--red-dark);
+  color: var(--red-dark);
+  background: transparent;
+}
+
+.button--outline:hover {
+  color: white;
   background: var(--red-dark);
 }
 
